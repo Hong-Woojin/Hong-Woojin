@@ -18,7 +18,7 @@ $\color{#ff0000}{\text{sheher}}$ <img width="20" height="20" alt="IMG-6620" src=
 
  $\color{#ff0000}{\text{♡ . ♡ . }}$ ♡ . ♡ . $\color{#4b4e53}{\text{♡ . ♡}}$
 
-[𝔖𝔱𝔯𝔞𝔴](https://leahisyouthsbraineatingamoeba.straw.page) $\color{#4b4e53}{\text{♡}}$ [𝔞𝔱𝔞](https://leah365.atabook.org/) $\color{#4b4e53}{\text{♡}}$ [𝔭𝔯𝔫𝔰](https://en.pronouns.page/@leayuh) $\color{#4b4e53}{\text{♡}}$ [𝔰𝔭𝔞𝔠𝔢𝔥𝔢𝔶](https://spacehey.com/leah365)
+[𝔖𝔱𝔯𝔞𝔴](https://leahisyouthsbraineatingamoeba.straw.page) $\color{#4b4e53}{\text{♡}}$ [𝔞𝔱𝔞](https://leah365.atabook.org/) $\color{#4b4e53}{\text{♡}}$ [𝔭𝔯𝔫𝔰](https://en.pronouns.page/@leayuh) $\color{#4b4e53}{\text{♡}}$ [𝔰𝔭𝔞𝔠𝔢𝔥𝔢𝔶](https://spacehey.com/leah365) $\color{#4b4e53}{\text{♡}}$ [𝔢𝔵𝔱𝔢𝔫𝔡𝔢𝔡](https://leahleahleahleah.carrd.co/)
 
 
 
