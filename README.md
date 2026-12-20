@@ -1,19 +1,6 @@
 ![](https://komarev.com/ghpvc/?username=Hong-Woojin&color=grey) 99.9% of these are my own views bc i glaze tf outta myself
 
 
-<script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
-<div id="typewriter"></div>
-<script>
-  new Typewriter('#typewriter', {
-    strings: ['Hello', 'World'],
-    autoStart: true,
-    cursor: '|'
-  });
-</script>
-
-
-
-
 [MI WIFEEE](https://github.com/82-major)
 
 
