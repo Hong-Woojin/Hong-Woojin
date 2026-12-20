@@ -1,3 +1,5 @@
+![](https://komarev.com/ghpvc/?username=Hong-Woojin&color=grey) 99.9% of these are my own views bc i glaze tf outta myself
+
 [MI WIFEEE](https://github.com/82-major)
 
 
