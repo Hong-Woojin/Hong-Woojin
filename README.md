@@ -1,6 +1,9 @@
 ![](https://komarev.com/ghpvc/?username=Hong-Woojin&color=grey) 99.9% of these are my own views bc i glaze tf outta myself
 
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&color=626C71&width=435&lines=Life+is+great;Just+gotta+be+a+dick+sometimes)](https://git.io/typing-svg)
+
+
 [MI WIFEEE](https://github.com/82-major)
 
 
