@@ -15,7 +15,7 @@
 
 
 
-[𝔖𝔱𝔯𝔞𝔴](https://hyeonju.straw.page) $\color{#4b4e53}{\text{♡}}$ [𝔞𝔱𝔞](https://leah365.atabook.org/) $\color{#4b4e53}{\text{♡}}$ [𝔭𝔯𝔫𝔰](https://en.pronouns.page/@leayuh) $\color{#4b4e53}{\text{♡}}$ [𝔰𝔭𝔞𝔠𝔢𝔥𝔢𝔶](https://spacehey.com/leah365) $\color{#4b4e53}{\text{♡}}$ [𝔢𝔵𝔱𝔢𝔫𝔡𝔢𝔡](https://leahleahleahleah.carrd.co/)
+[𝔖𝔱𝔯𝔞𝔴](https://hyeonju.straw.page) $\color{#4b4e53}{\text{♡}}$ [𝔞𝔱𝔞](https://leah365.atabook.org/) $\color{#4b4e53}{\text{♡}}$ [𝔭𝔯𝔫𝔰](https://en.pronouns.page/@LeahPeepeehead) $\color{#4b4e53}{\text{♡}}$ [𝔰𝔭𝔞𝔠𝔢𝔥𝔢𝔶](https://spacehey.com/leah365) $\color{#4b4e53}{\text{♡}}$ [𝔢𝔵𝔱𝔢𝔫𝔡𝔢𝔡](https://leahleahleahleah.carrd.co/)
 
 <img width="150" height="20" alt="0005-citystars" src="https://github.com/user-attachments/assets/72b80530-0deb-4ae2-9cdd-8caf1b53efa4" />
 <img width="150" height="20" alt="0035-edgyred" src="https://github.com/user-attachments/assets/f8df7944-5d3f-4607-bc91-ac29a5c1ed1c" />
