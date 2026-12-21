@@ -1,3 +1,5 @@
+
+
 ![](https://komarev.com/ghpvc/?username=Hong-Woojin&color=grey) 99.9% of these are my own views bc i glaze tf outta myself
 
 
@@ -27,6 +29,8 @@
 <img width="150" height="20" alt="f21" src="https://github.com/user-attachments/assets/0c1ae66c-5eae-4ae5-93dd-c1f9af8f0c04" />
 <img width="150" height="20" alt="k10" src="https://github.com/user-attachments/assets/7a6514e0-38dc-43a1-84c4-3e7c6ea0ade4" />
 <img width="150" height="20" alt="v16" src="https://github.com/user-attachments/assets/159f4792-8f6a-448a-8b3d-4fe9af977502" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=626C71&width=435&lines=%22+Believe+in+yourself...;believe+in+us+%22;%22+Ack+!!+%22)](https://git.io/typing-svg)
 
 
 
