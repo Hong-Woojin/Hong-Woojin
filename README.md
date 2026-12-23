@@ -1,4 +1,1 @@
-
-
-
-
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&pause=1000&color=9F9F9F&width=435&lines=%22+What+if+I+just+hold+on+for+awhile%3F+%22;baby%E2%81%9Ftheres+no+drug%E2%81%9Fquite+like+denial;oh+my%2C+if+this+is+goodbye...;don't+leave+me+loving+you.+%22)](https://git.io/typing-svg)
