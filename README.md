@@ -3,9 +3,4 @@
     . “Now, who is the eldest son? He was always smart and active… It’s me. Jang Jun-woo‑woo. Babel’s true fearless leader is Jang Jun-woo!” .
 </div>
 
-<img width="2048" height="2048" alt="1988" src="https://github.com/user-attachments/assets/ea21a738-3915-4e91-b76e-2a82bc3cc425" />
-
-" ---- -------- ------ ------- "
-
-<img width="2048" height="2048" alt="1989" src="https://github.com/user-attachments/assets/97e445f4-3b5e-4e56-8582-e93f15d29999" />
-
+<img width="500" height="450" alt="500" src="https://github.com/user-attachments/assets/ea21a738-3915-4e91-b76e-2a82bc3cc425" />
