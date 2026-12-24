@@ -10,7 +10,7 @@
 
 - If ur gonna only int with me just to sit in silence for 40 mins and then suddenly say u gtg, just dont even bothering interacting atp.
 
-- The block buttons free btw. U dont need suppoerter to unlock it. Just saying.
+- The block button is free btw. U dont need suppoerter to unlock it or anything. Just saying.
 
 - If I approch u and u dont say nothing or u boop or something and then just go silent, then i'm just gonna stop approching u and everythings gonna go from there. I'll either unadd you after some time of no interaction so yeah (if ur a friend)
 
