@@ -5,5 +5,16 @@
 <div align="center">
     𝕃𝕖𝕒𝕙 / 𝕊𝕠𝕦𝕞𝕒
 </div>
+<div align="center">
+    𝒮𝒽𝑒 ༝ 𝒽𝑒𝓇
+</div>
+<div align="center">
+    pan𝐥𝐞𝐬𝐛𝐢𝐚𝐧
+</div>
+<div align="center">
+    𝐄𝐚𝐬𝐭 𝐂𝐨𝐚𝐬𝐭 𝐔𝐒𝐀 𝐄𝐒𝐓
+</div><details><summary>wip</summary></details>
+<details> <summary>wip</summary>wip</details>
+
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=C7C6FF&width=435&lines=%22+Put+your+tips+down+on+the+line;won't+stop+till+the+world+is+mine!+%22)](https://git.io/typing-svg)
