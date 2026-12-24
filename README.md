@@ -21,3 +21,5 @@
 - uh yeah anyway I like boxing, basketball and geography.
 
 - have a good day
+
+also, check out my [strawpage](https://hyeonju.straw.page) and sign my [atabook](https://leah365.atabook.org/) if you want to. Love and hate mail are accepted I don't give a fuck lol. My [extended carrd](https://leahleahleahleah.carrd.co/) goes into more info of my dni, byi, ect. My [pronouns page](https://en.pronouns.page/@LeahPeepeehead) isnt to important. But if you use neo pronouns, please atleast read the content warning byi.
