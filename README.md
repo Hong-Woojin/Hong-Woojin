@@ -7,3 +7,17 @@
   
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1994&pause=1000&color=FF0000&width=435&lines=%22+I+won't+kill+you+first.+%22;%22+But+who+do+you+think+is+next%3F+%22)](https://git.io/typing-svg)
+
+- If ur gonna only int with me just to sit in silence for 40 mins and then suddenly say u gtg, just dont even bothering interacting atp.
+
+- The block buttons free btw. U dont need suppoerter to unlock it. Just saying.
+
+- If I approch u and u dont say nothing or u boop or something and then just go silent, then i'm just gonna stop approching u and everythings gonna go from there. I'll either unadd you after some time of no interaction so yeah (if ur a friend)
+
+- If I have something to say, I'll say it straight up. If you don'ty like it, then just don't int.
+
+- If u get annoyed from people taking insults to the heart, just gen grow tf up. U can't just insult somebody and expect them to be happy with it u dumb fuck. (aimed)
+
+- uh yeah anyway I like boxing, basketball and geography.
+
+- have a good day
