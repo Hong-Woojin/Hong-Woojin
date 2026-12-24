@@ -14,7 +14,7 @@
 
 - If I approch u and u dont say nothing or u boop or something and then just go silent, then i'm just gonna stop approching u and everythings gonna go from there. I'll either unadd you after some time of no interaction so yeah (if ur a friend)
 
-- If I have something to say, I'll say it straight up. If you don'ty like it, then just don't int.
+- If I have something to say, I'll say it straight up. If you don't like it, then just don't int.
 
 - If u get annoyed from people taking insults to the heart, just gen grow tf up. U can't just insult somebody and expect them to be happy with it u dumb fuck. (aimed)
 
