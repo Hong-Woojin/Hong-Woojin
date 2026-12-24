@@ -16,3 +16,6 @@
 - have a good day
 
 also, check out my [strawpage](https://hyeonju.straw.page) and sign my [atabook](https://leah365.atabook.org/) if you want to. Love and hate mail are accepted I don't give a fuck lol. My [extended carrd](https://leahleahleahleah.carrd.co/) goes into more info of my dni, byi, ect. My [pronouns page](https://en.pronouns.page/@LeahPeepeehead) isnt to important. But if you use neo pronouns, please atleast read the content warning byi.
+
+<img width="736" height="552" alt="2e86f3897c060ad905954c28757551c7" src="https://github.com/user-attachments/assets/d96a7213-a27b-4e5c-abd3-295a84926be7" />
+
