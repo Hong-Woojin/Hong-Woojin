@@ -1,5 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=FF919D&width=435&lines=%22+Won't+apologize+once+im+in+my+zone;Feelin'+like+young+and+reckless%2C+%22;%22+young+and+reckless+%22)](https://git.io/typing-svg)
 
+
 <img width="550" height="300" alt="#SOUMA 🦄" src="https://github.com/user-attachments/assets/8213f7ee-67af-4a05-b33c-50069f809f31" />
 
 <div align="center">
@@ -28,3 +29,5 @@ ________
 check out my [strawpage](https://1derzzzz.straw.page) and my [atabook](https://leah365.atabook.org/) yo!!
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=C7C6FF&width=435&lines=%22+Put+your+tips+down+on+the+line;won't+stop+till+the+world+is+mine!+%22)](https://git.io/typing-svg)
+
+[![Hits](https://hits.sh/github.com/ONE-OR-ElGHT.svg?style=flat-square&label=1derz!&extraCount=2000000&color=4c45dd)](https://hits.sh/github.com/ONE-OR-ElGHT/) [![Hits](https://hits.sh/github.com/ONE-OR-ElGHT.svg?style=flat-square&label=%E2%94%80%E0%AD%A8%E0%A7%8E%E2%94%80&color=4c45dd)](https://hits.sh/github.com/ONE-OR-ElGHT/)
