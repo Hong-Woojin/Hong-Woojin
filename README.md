@@ -17,7 +17,13 @@
     literally Souma's duplicate!
 </div>
 
-<details> <summary>ONE OR EIGHT</summary>wip</details>
+_________
+
+<details> <summary>ONE OR EIGHT</summary>ONE OR EIGHT (一か八か), also stylized as 1OR8, is an 8-member Global-Based Japanese boy group under Avex Trax. They were formed on April 25, 2023 through the WARPs DIG – Battle Audition project, once the final lineup was announced the members trained until April 25, 2024. The group consists of Souma, Mizuki, Tsubasa, Reia, Ryota, Takeru, Yuga, and Neo. They released their first pre-debut song “KAWASAKI,” on June 20, 2024, and made their official debut on August 16, 2024, with the single “Don’t Tell Nobody”. On May 27, 2025, the group officially signed with the U.S. label Atlantic Music Group.
+
+</details>
+
+________
 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=C7C6FF&width=435&lines=%22+Put+your+tips+down+on+the+line;won't+stop+till+the+world+is+mine!+%22)](https://git.io/typing-svg)
