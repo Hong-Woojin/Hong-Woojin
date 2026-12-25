@@ -3,16 +3,16 @@
 <img width="550" height="300" alt="#SOUMA 🦄" src="https://github.com/user-attachments/assets/8213f7ee-67af-4a05-b33c-50069f809f31" />
 
 <div align="center">
-    𝕃𝕖𝕒𝕙 / 𝕊𝕠𝕦𝕞𝕒
+    ゛𝕃𝕖𝕒𝕙 / 𝕊𝕠𝕦𝕞𝕒 ◞
 </div>
 <div align="center">
-    she ༝ her
+   ◞ㅤㅤㅤㅤㅤ she ༝ herㅤㅤㅤㅤㅤ◞
 </div>
 <div align="center">
-    pan𝐥𝐞𝐬𝐛𝐢𝐚𝐧
+  .ㅤㅤㅤㅤㅤ  pan𝐥𝐞𝐬𝐛𝐢𝐚𝐧ㅤㅤㅤㅤㅤ.
 </div>
 <div align="center">
-    𝐄𝐚𝐬𝐭 𝐂𝐨𝐚𝐬𝐭 𝐔𝐒𝐀 𝐄𝐒𝐓
+    ゛ㅤㅤㅤㅤㅤ𝐄𝐚𝐬𝐭 𝐂𝐨𝐚𝐬𝐭 𝐔𝐒𝐀 𝐄𝐒𝐓ㅤㅤㅤㅤㅤ゛
     <div align="center">
     literally Souma's duplicate!
 </div>
