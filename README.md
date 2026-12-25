@@ -6,13 +6,16 @@
     𝕃𝕖𝕒𝕙 / 𝕊𝕠𝕦𝕞𝕒
 </div>
 <div align="center">
-    𝒮𝒽𝑒 ༝ 𝒽𝑒𝓇
+    she ༝ her
 </div>
 <div align="center">
     pan𝐥𝐞𝐬𝐛𝐢𝐚𝐧
 </div>
 <div align="center">
     𝐄𝐚𝐬𝐭 𝐂𝐨𝐚𝐬𝐭 𝐔𝐒𝐀 𝐄𝐒𝐓
+    <div align="center">
+    literally Souma's duplicate!
+</div>
 </div><details><summary>wip</summary></details>
 <details> <summary>wip</summary>wip</details>
 
