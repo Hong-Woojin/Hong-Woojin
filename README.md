@@ -16,8 +16,8 @@
     <div align="center">
     literally Souma's duplicate!
 </div>
-</div><details><summary>wip</summary></details>
-<details> <summary>wip</summary>wip</details>
+
+<details> <summary>ONE OR EIGHT</summary>wip</details>
 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=C7C6FF&width=435&lines=%22+Put+your+tips+down+on+the+line;won't+stop+till+the+world+is+mine!+%22)](https://git.io/typing-svg)
